@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body {font-family: Arial, Helvetica, sans-serif;}
+.container{
+  width: 30%;
+  border: 1px solid black;
+  display: null;
+  margin : 10px;
+  padding: 20px;
+}
+
+#Login-Button1{
+  background-color: green;
+  color: white;
+  padding: 2px;
+  border: null;
+  cursor: pointer;
+  width: 60px;
+}
+
+#remember-me{
+  cursor: pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+<a href="index.html">Home</a>
+<form class="model-content" action="/login.jsp">
+  <div class="container" id="login-form">
+    <label for="user"><b>Username</b></label><br>
+    <input type="text" placeholder="Username" style="width: 100%; margin-bottom: 10px" required><br><br>
+
+    <label for="psw"><b>Password</b></label>
+    <input type="password" placeholder="Password" style="width: 100%; margin-bottom: 10px" required><br><br>
+
+    <button id="Login-Button1" type="submit" onclick="document.getElementById('Login-Form').style.display='block'">Login</button>
+    <input id="remember-me" type="checkbox" checked="checked">Remember Me</input>
+
+    <a href="index.html" style="float: right;">Forgot Password?</a>
+  </div>
+</form>
+
+
+<script>
+// Get the modal
+var modal = document.getElementById('Login-Form');
+
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+</body>
+
+</html>

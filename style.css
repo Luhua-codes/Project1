@@ -1,0 +1,15 @@
+body{
+  background-image: image("tester.jpg");
+}
+
+h1{
+  color: blue;
+}
+
+table, th, td{border: 2px solid black;
+border-collapse: collapse;}
+th{padding: 5px}
+footer{padding-top: 10px}
+div{margin: 30px;}
+
+p{font-family: loki, add "loki.tff"}

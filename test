@@ -1,0 +1,39 @@
+<html>
+
+<head>
+<title>google</title>
+	<h1>heading 1</h1>
+  <h2>heading 2</h2>
+  <h3>heading 3</h3>
+  <h4>heading 4</h4>
+  <h5>heading 5</h5>
+  <h6>heading 6</h6>
+</head>
+
+<body>
+	<p>
+  	<b>Hello</b> <u>world</u>
+    </br>wow now I can use <i>ao3</i>
+    </br><a href= "http://pad.haroopress.com/">HAROOPAD</a>
+  </p>
+
+  <p>but what's the difference with this and markdown
+	</br>basically markdown is HTML with simpler syntax
+	</br>nOICE
+  </p>
+
+    <a href= "http://elearnbox.yd.com/moodle/mod/scorm/player.php">
+    	<p>Young Drivers
+        </br>test
+        </br>is this still a link?
+        </p>
+    </a>
+<p>
+    <a href= "https://picrew.me/image_maker/98926">icon</a>
+</br>    <a href= "https://www.kcrw.com/culture/articles/kcrw-partner-screening-good-omens/@@images/efe161d1-dc1c-4b8a-ae87-4e9abd8c8bac.jpeg">
+	<img src= "https://www.kcrw.com/culture/articles/kcrw-partner-screening-good-omens/@@images/efe161d1-dc1c-4b8a-ae87-4e9abd8c8bac.jpeg" width="300" height = "200"></img>
+    </a>
+</p>
+<p style="color: blue">GOOD OMENS FTW</p>
+</body>
+</html>
